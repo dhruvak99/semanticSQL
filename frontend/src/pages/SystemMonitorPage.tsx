@@ -117,16 +117,16 @@ export function SystemMonitorPage() {
           <Grid item md={3} xs={12}>
             <Panel title="Query Outcome Breakdown">
               <DonutChart centerLabel={monitor.total_queries.toString()} segments={[
-                { label: 'Success', value: percent(monitor.successful_queries, monitor.total_queries), color: '#16a34a' },
-                { label: 'Failure', value: percent(monitor.failed_queries, monitor.total_queries), color: '#ef4444' }
+                { label: 'Success', value: percent(monitor.successful_queries, monitor.total_queries), color: '#FFB000' },
+                { label: 'Failure', value: percent(monitor.failed_queries, monitor.total_queries), color: '#FF6B5E' }
               ]} />
             </Panel>
           </Grid>
           <Grid item md={3} xs={12}>
             <Panel title="Cache Performance">
               <DonutChart centerLabel={monitor.total_queries.toString()} segments={[
-                { label: 'Hits', value: percent(monitor.cache_hits, monitor.total_queries), color: '#2563eb' },
-                { label: 'Misses', value: percent(monitor.cache_misses, monitor.total_queries), color: '#f59e0b' }
+                { label: 'Hits', value: percent(monitor.cache_hits, monitor.total_queries), color: '#F58220' },
+                { label: 'Misses', value: percent(monitor.cache_misses, monitor.total_queries), color: '#FFB000' }
               ]} />
             </Panel>
           </Grid>

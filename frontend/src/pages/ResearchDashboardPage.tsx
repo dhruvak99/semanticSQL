@@ -103,24 +103,24 @@ export function ResearchDashboardPage() {
           <Grid item md={4} xs={12}>
             <Panel subtitle={`${analytics.cache_hits} hits, ${analytics.cache_misses} misses`} title="Semantic Cache Evaluation">
               <DonutChart centerLabel={`${analytics.cache_hit_rate.toFixed(1)}%`} segments={[
-                { label: 'Cache Hits', value: percent(analytics.cache_hits, analytics.total_queries), color: '#16a34a' },
-                { label: 'Cache Misses', value: percent(analytics.cache_misses, analytics.total_queries), color: '#ef4444' }
+                { label: 'Cache Hits', value: percent(analytics.cache_hits, analytics.total_queries), color: '#F58220' },
+                { label: 'Cache Misses', value: percent(analytics.cache_misses, analytics.total_queries), color: '#FFB000' }
               ]} />
             </Panel>
           </Grid>
           <Grid item md={4} xs={12}>
             <Panel subtitle={`${analytics.llm_queries} LLM, ${analytics.rule_queries} Rule`} title="Query Generation Analysis">
               <DonutChart centerLabel={analytics.total_queries.toString()} segments={[
-                { label: 'LLM', value: percent(analytics.llm_queries, analytics.total_queries), color: '#7c3aed' },
-                { label: 'Rule', value: percent(analytics.rule_queries, analytics.total_queries), color: '#0891b2' }
+                { label: 'LLM', value: percent(analytics.llm_queries, analytics.total_queries), color: '#FFB35C' },
+                { label: 'Rule', value: percent(analytics.rule_queries, analytics.total_queries), color: '#FFD166' }
               ]} />
             </Panel>
           </Grid>
           <Grid item md={4} xs={12}>
             <Panel subtitle={`${analytics.successful_queries} successful, ${analytics.failed_queries} failed`} title="Query Outcome Analysis">
               <DonutChart centerLabel={`${successRate.toFixed(1)}%`} segments={[
-                { label: 'Success', value: successRate, color: '#16a34a' },
-                { label: 'Failure', value: percent(analytics.failed_queries, analytics.total_queries), color: '#ef4444' }
+                { label: 'Success', value: successRate, color: '#FFB000' },
+                { label: 'Failure', value: percent(analytics.failed_queries, analytics.total_queries), color: '#FF6B5E' }
               ]} />
             </Panel>
           </Grid>

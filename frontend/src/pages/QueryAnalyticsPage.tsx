@@ -84,8 +84,8 @@ export function QueryAnalyticsPage() {
           <Panel title="Success vs Failure">
             {isLoading ? <CircularProgress size={22} /> : hasHistory ? (
               <DonutChart centerLabel={analytics.total_queries.toString()} segments={[
-                { label: 'Success', value: percent(analytics.successful_queries, analytics.total_queries), color: '#16a34a' },
-                { label: 'Failure', value: percent(analytics.failed_queries, analytics.total_queries), color: '#ef4444' }
+                { label: 'Success', value: percent(analytics.successful_queries, analytics.total_queries), color: '#FFB000' },
+                { label: 'Failure', value: percent(analytics.failed_queries, analytics.total_queries), color: '#FF6B5E' }
               ]} />
             ) : <EmptyState />}
           </Panel>
@@ -94,8 +94,8 @@ export function QueryAnalyticsPage() {
           <Panel title="Cache Hit vs Miss">
             {isLoading ? <CircularProgress size={22} /> : hasHistory ? (
               <DonutChart centerLabel={analytics.total_queries.toString()} segments={[
-                { label: 'Hit', value: percent(analytics.cache_hits, analytics.total_queries), color: '#2563eb' },
-                { label: 'Miss', value: percent(analytics.cache_misses, analytics.total_queries), color: '#f59e0b' }
+                { label: 'Hit', value: percent(analytics.cache_hits, analytics.total_queries), color: '#F58220' },
+                { label: 'Miss', value: percent(analytics.cache_misses, analytics.total_queries), color: '#FFB000' }
               ]} />
             ) : <EmptyState />}
           </Panel>
@@ -104,8 +104,8 @@ export function QueryAnalyticsPage() {
           <Panel title="Rule vs LLM Generation">
             {isLoading ? <CircularProgress size={22} /> : hasHistory ? (
               <DonutChart centerLabel={analytics.total_queries.toString()} segments={[
-                { label: 'Rule', value: percent(analytics.rule_generation_count, analytics.total_queries), color: '#0891b2' },
-                { label: 'LLM', value: percent(analytics.llm_generation_count, analytics.total_queries), color: '#7c3aed' }
+                { label: 'Rule', value: percent(analytics.rule_generation_count, analytics.total_queries), color: '#FFD166' },
+                { label: 'LLM', value: percent(analytics.llm_generation_count, analytics.total_queries), color: '#FFB35C' }
               ]} />
             ) : <EmptyState />}
           </Panel>
@@ -113,7 +113,7 @@ export function QueryAnalyticsPage() {
         <Grid item md={3} xs={12}>
           <Panel title="Query Volume Over Time">
             {isLoading ? <CircularProgress size={22} /> : volumeData.length > 0 ? (
-              <LineChart color="#7c3aed" data={volumeData} labels={volumeLabels} />
+              <LineChart color="#F58220" data={volumeData} labels={volumeLabels} />
             ) : <EmptyState />}
           </Panel>
         </Grid>

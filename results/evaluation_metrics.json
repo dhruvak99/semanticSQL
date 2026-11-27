@@ -1,86 +1,86 @@
 {
   "benchmark_version": "1.0.0",
   "cache_comparison": {
-    "average_cache_hit_latency_ms": 171.987,
-    "average_cache_miss_latency_ms": 698.613,
-    "cache_hit_rate_improvement": 43.632,
-    "cache_miss_rate_reduction": 43.632,
-    "cold_cache_accuracy": 45.474,
-    "cold_cache_average_latency_ms": 397.842,
-    "cold_cache_hit_rate": 54.684,
-    "cold_cache_miss_rate": 45.316,
-    "latency_improvement_percent": 51.326,
-    "semantic_cache_effectiveness": 43.632,
-    "warm_cache_accuracy": 47.474,
-    "warm_cache_average_latency_ms": 193.647,
-    "warm_cache_hit_rate": 98.316,
-    "warm_cache_miss_rate": 1.684
+    "average_cache_hit_latency_ms": 122.067,
+    "average_cache_miss_latency_ms": 1005.889,
+    "cache_hit_rate_improvement": 0.263,
+    "cache_miss_rate_reduction": 0.263,
+    "cold_cache_accuracy": 45.158,
+    "cold_cache_average_latency_ms": 124.427,
+    "cold_cache_hit_rate": 99.632,
+    "cold_cache_miss_rate": 0.368,
+    "latency_improvement_percent": 0.429,
+    "semantic_cache_effectiveness": 0.263,
+    "warm_cache_accuracy": 45.158,
+    "warm_cache_average_latency_ms": 123.893,
+    "warm_cache_hit_rate": 99.895,
+    "warm_cache_miss_rate": 0.105
   },
   "cold_cache": {
     "accuracy_by_category": {
       "AVG": {
-        "accuracy": 75.0,
-        "passed": 90,
+        "accuracy": 76.667,
+        "passed": 92,
         "total": 120
       },
       "COUNT": {
-        "accuracy": 68.0,
-        "passed": 102,
+        "accuracy": 68.667,
+        "passed": 103,
         "total": 150
       },
       "DISTINCT": {
-        "accuracy": 37.778,
-        "passed": 34,
+        "accuracy": 44.444,
+        "passed": 40,
         "total": 90
       },
       "EXISTS": {
-        "accuracy": 42.222,
-        "passed": 38,
-        "total": 90
-      },
-      "GROUP_BY": {
-        "accuracy": 19.333,
-        "passed": 29,
-        "total": 150
-      },
-      "HAVING": {
-        "accuracy": 61.667,
-        "passed": 74,
-        "total": 120
-      },
-      "IN": {
-        "accuracy": 68.889,
-        "passed": 62,
-        "total": 90
-      },
-      "JOIN": {
-        "accuracy": 47.222,
-        "passed": 85,
-        "total": 180
-      },
-      "LIMIT": {
-        "accuracy": 4.444,
-        "passed": 4,
-        "total": 90
-      },
-      "MAX": {
         "accuracy": 53.333,
         "passed": 48,
         "total": 90
       },
+      "GROUP_BY": {
+        "accuracy": 28.0,
+        "passed": 42,
+        "total": 150
+      },
+      "HAVING": {
+        "accuracy": 49.167,
+        "passed": 59,
+        "total": 120
+      },
+      "IN": {
+        "accuracy": 58.889,
+        "passed": 53,
+        "total": 90
+      },
+      "JOIN": {
+        "accuracy": 30.0,
+        "passed": 54,
+        "total": 180
+      },
+      "LIMIT": {
+        "accuracy": 12.222,
+        "passed": 11,
+        "total": 90
+      },
+      "MAX": {
+        "accuracy": 48.889,
+        "passed": 44,
+        "total": 90
+      },
       "MIN": {
-        "accuracy": 70.0,
-        "passed": 63,
+        "accuracy": 63.333,
+        "passed": 57,
         "total": 90
       },
       "NESTED": {
-        "accuracy": 55.333,
-        "passed": 83,
+        "accuracy": 56.0,
+        "passed": 84,
         "total": 150
       },
       "ORDER_BY": {
-        "accuracy": 15.556,
-        "passed": 14,
+        "accuracy": 13.333,
+        "passed": 12,
         "total": 90
       },
       "SELECT": {
@@ -89,132 +89,132 @@
         "total": 90
       },
       "SUM": {
-        "accuracy": 42.222,
-        "passed": 38,
+        "accuracy": 53.333,
+        "passed": 48,
         "total": 90
       },
       "WHERE": {
-        "accuracy": 23.333,
-        "passed": 28,
+        "accuracy": 22.5,
+        "passed": 27,
         "total": 120
       }
     },
     "accuracy_by_difficulty": {
       "easy": {
-        "accuracy": 35.079,
-        "passed": 221,
+        "accuracy": 36.825,
+        "passed": 232,
         "total": 630
       },
       "hard": {
-        "accuracy": 46.275,
-        "passed": 236,
+        "accuracy": 39.02,
+        "passed": 199,
         "total": 510
       },
       "medium": {
-        "accuracy": 56.667,
-        "passed": 374,
+        "accuracy": 57.879,
+        "passed": 382,
         "total": 660
       }
     },
-    "average_execution_time_ms": 397.842,
-    "average_similarity_score": 0.879,
-    "cache_hit_rate": 54.684,
-    "cache_miss_rate": 45.316,
+    "average_execution_time_ms": 124.427,
+    "average_similarity_score": 0.97,
+    "cache_hit_rate": 99.632,
+    "cache_miss_rate": 0.368,
     "dataset_analysis": {
       "functional": {
-        "accuracy": 45.333,
-        "passed": 136,
+        "accuracy": 51.667,
+        "passed": 155,
         "total": 300
       },
       "invalid": {
-        "accuracy": 33.0,
-        "passed": 33,
+        "accuracy": 45.0,
+        "passed": 45,
         "total": 100
       },
       "semantic": {
-        "accuracy": 46.333,
-        "passed": 695,
+        "accuracy": 43.867,
+        "passed": 658,
         "total": 1500
       }
     },
-    "failed_queries": 1036,
-    "functional_accuracy": 45.333,
+    "failed_queries": 1042,
+    "functional_accuracy": 51.667,
     "generation_mode_distribution": {
-      "LLM": 1853,
+      "LLM": 1894,
       "Rule": 4,
-      "unknown": 43
+      "unknown": 2
     },
-    "invalid_detection_accuracy": 33.0,
-    "maximum_execution_time_ms": 4304.5,
-    "median_execution_time_ms": 201.05,
-    "minimum_execution_time_ms": 18.5,
-    "overall_accuracy": 45.474,
-    "p95_execution_time_ms": 998.1,
-    "result_equivalence_rate": 53.722,
-    "semantic_accuracy": 46.333,
-    "sql_equivalence_rate": 1.722,
-    "standard_deviation_execution_time_ms": 334.449,
-    "successful_queries": 864,
+    "invalid_detection_accuracy": 45.0,
+    "maximum_execution_time_ms": 4460.7,
+    "median_execution_time_ms": 120.5,
+    "minimum_execution_time_ms": 103.0,
+    "overall_accuracy": 45.158,
+    "p95_execution_time_ms": 139.0,
+    "result_equivalence_rate": 53.222,
+    "semantic_accuracy": 43.867,
+    "sql_equivalence_rate": 2.111,
+    "standard_deviation_execution_time_ms": 103.809,
+    "successful_queries": 858,
     "total_queries": 1900,
-    "validation_failure_rate": 16.789
+    "validation_failure_rate": 18.947
   },
-  "execution_timestamp": "2026-07-05T17:43:14.323836+00:00",
+  "execution_timestamp": "2026-10-24T04:07:55.976393+00:00",
   "experiment_name": "SemanticSQL Benchmark Evaluation",
   "overall": {
     "accuracy_by_category": {
       "AVG": {
-        "accuracy": 77.083,
-        "passed": 185,
+        "accuracy": 76.667,
+        "passed": 184,
         "total": 240
       },
       "COUNT": {
-        "accuracy": 69.667,
-        "passed": 209,
+        "accuracy": 68.667,
+        "passed": 206,
         "total": 300
       },
       "DISTINCT": {
-        "accuracy": 37.778,
-        "passed": 68,
+        "accuracy": 44.444,
+        "passed": 80,
         "total": 180
       },
       "EXISTS": {
-        "accuracy": 42.778,
-        "passed": 77,
+        "accuracy": 53.333,
+        "passed": 96,
         "total": 180
       },
       "GROUP_BY": {
-        "accuracy": 21.0,
-        "passed": 63,
+        "accuracy": 28.0,
+        "passed": 84,
         "total": 300
       },
       "HAVING": {
-        "accuracy": 62.917,
-        "passed": 151,
+        "accuracy": 49.167,
+        "passed": 118,
         "total": 240
       },
       "IN": {
-        "accuracy": 69.444,
-        "passed": 125,
+        "accuracy": 58.889,
+        "passed": 106,
         "total": 180
       },
       "JOIN": {
-        "accuracy": 52.5,
-        "passed": 189,
+        "accuracy": 30.0,
+        "passed": 108,
         "total": 360
       },
       "LIMIT": {
-        "accuracy": 4.444,
-        "passed": 8,
+        "accuracy": 12.222,
+        "passed": 22,
         "total": 180
       },
       "MAX": {
-        "accuracy": 55.556,
-        "passed": 100,
+        "accuracy": 48.889,
+        "passed": 88,
         "total": 180
       },
       "MIN": {
-        "accuracy": 67.222,
-        "passed": 121,
+        "accuracy": 63.333,
+        "passed": 114,
         "total": 180
       },
       "NESTED": {
@@ -223,225 +223,225 @@
         "total": 300
       },
       "ORDER_BY": {
-        "accuracy": 15.556,
-        "passed": 28,
+        "accuracy": 13.333,
+        "passed": 24,
         "total": 180
       },
       "SELECT": {
-        "accuracy": 41.667,
-        "passed": 75,
+        "accuracy": 43.333,
+        "passed": 78,
         "total": 180
       },
       "SUM": {
-        "accuracy": 43.889,
-        "passed": 79,
+        "accuracy": 53.333,
+        "passed": 96,
         "total": 180
       },
       "WHERE": {
-        "accuracy": 23.75,
-        "passed": 57,
+        "accuracy": 22.5,
+        "passed": 54,
         "total": 240
       }
     },
     "accuracy_by_difficulty": {
       "easy": {
-        "accuracy": 35.317,
-        "passed": 445,
+        "accuracy": 36.825,
+        "passed": 464,
         "total": 1260
       },
       "hard": {
-        "accuracy": 48.824,
-        "passed": 498,
+        "accuracy": 39.02,
+        "passed": 398,
         "total": 1020
       },
       "medium": {
-        "accuracy": 57.576,
-        "passed": 760,
+        "accuracy": 57.879,
+        "passed": 764,
         "total": 1320
       }
     },
-    "average_execution_time_ms": 295.744,
-    "average_similarity_score": 0.924,
-    "cache_hit_rate": 76.5,
-    "cache_miss_rate": 23.5,
+    "average_execution_time_ms": 124.16,
+    "average_similarity_score": 0.97,
+    "cache_hit_rate": 99.763,
+    "cache_miss_rate": 0.237,
     "dataset_analysis": {
       "functional": {
-        "accuracy": 48.167,
-        "passed": 289,
+        "accuracy": 51.667,
+        "passed": 310,
         "total": 600
       },
       "invalid": {
-        "accuracy": 31.5,
-        "passed": 63,
+        "accuracy": 45.0,
+        "passed": 90,
         "total": 200
       },
       "semantic": {
-        "accuracy": 47.133,
-        "passed": 1414,
+        "accuracy": 43.867,
+        "passed": 1316,
         "total": 3000
       }
     },
-    "failed_queries": 2034,
-    "functional_accuracy": 48.167,
+    "failed_queries": 2084,
+    "functional_accuracy": 51.667,
     "generation_mode_distribution": {
-      "LLM": 3740,
+      "LLM": 3788,
       "Rule": 8,
-      "unknown": 52
+      "unknown": 4
     },
-    "invalid_detection_accuracy": 31.5,
-    "maximum_execution_time_ms": 4304.5,
-    "median_execution_time_ms": 179.7,
-    "minimum_execution_time_ms": 18.5,
-    "overall_accuracy": 46.474,
-    "p95_execution_time_ms": 818.3,
-    "result_equivalence_rate": 54.056,
-    "semantic_accuracy": 47.133,
-    "sql_equivalence_rate": 1.722,
-    "standard_deviation_execution_time_ms": 262.967,
-    "successful_queries": 1766,
+    "invalid_detection_accuracy": 45.0,
+    "maximum_execution_time_ms": 4460.7,
+    "median_execution_time_ms": 121.0,
+    "minimum_execution_time_ms": 103.0,
+    "overall_accuracy": 45.158,
+    "p95_execution_time_ms": 140.4,
+    "result_equivalence_rate": 53.222,
+    "semantic_accuracy": 43.867,
+    "sql_equivalence_rate": 2.111,
+    "standard_deviation_execution_time_ms": 75.06,
+    "successful_queries": 1716,
     "total_queries": 3800,
-    "validation_failure_rate": 15.605
+    "validation_failure_rate": 18.947
   },
   "warm_cache": {
     "accuracy_by_category": {
       "AVG": {
-        "accuracy": 79.167,
-        "passed": 95,
+        "accuracy": 76.667,
+        "passed": 92,
         "total": 120
       },
       "COUNT": {
-        "accuracy": 71.333,
-        "passed": 107,
+        "accuracy": 68.667,
+        "passed": 103,
         "total": 150
       },
       "DISTINCT": {
-        "accuracy": 37.778,
-        "passed": 34,
+        "accuracy": 44.444,
+        "passed": 40,
         "total": 90
       },
       "EXISTS": {
+        "accuracy": 53.333,
+        "passed": 48,
+        "total": 90
+      },
+      "GROUP_BY": {
+        "accuracy": 28.0,
+        "passed": 42,
+        "total": 150
+      },
+      "HAVING": {
+        "accuracy": 49.167,
+        "passed": 59,
+        "total": 120
+      },
+      "IN": {
+        "accuracy": 58.889,
+        "passed": 53,
+        "total": 90
+      },
+      "JOIN": {
+        "accuracy": 30.0,
+        "passed": 54,
+        "total": 180
+      },
+      "LIMIT": {
+        "accuracy": 12.222,
+        "passed": 11,
+        "total": 90
+      },
+      "MAX": {
+        "accuracy": 48.889,
+        "passed": 44,
+        "total": 90
+      },
+      "MIN": {
+        "accuracy": 63.333,
+        "passed": 57,
+        "total": 90
+      },
+      "NESTED": {
+        "accuracy": 56.0,
+        "passed": 84,
+        "total": 150
+      },
+      "ORDER_BY": {
+        "accuracy": 13.333,
+        "passed": 12,
+        "total": 90
+      },
+      "SELECT": {
         "accuracy": 43.333,
         "passed": 39,
         "total": 90
       },
-      "GROUP_BY": {
-        "accuracy": 22.667,
-        "passed": 34,
-        "total": 150
-      },
-      "HAVING": {
-        "accuracy": 64.167,
-        "passed": 77,
-        "total": 120
-      },
-      "IN": {
-        "accuracy": 70.0,
-        "passed": 63,
-        "total": 90
-      },
-      "JOIN": {
-        "accuracy": 57.778,
-        "passed": 104,
-        "total": 180
-      },
-      "LIMIT": {
-        "accuracy": 4.444,
-        "passed": 4,
-        "total": 90
-      },
-      "MAX": {
-        "accuracy": 57.778,
-        "passed": 52,
-        "total": 90
-      },
-      "MIN": {
-        "accuracy": 64.444,
-        "passed": 58,
-        "total": 90
-      },
-      "NESTED": {
-        "accuracy": 56.667,
-        "passed": 85,
-        "total": 150
-      },
-      "ORDER_BY": {
-        "accuracy": 15.556,
-        "passed": 14,
-        "total": 90
-      },
-      "SELECT": {
-        "accuracy": 40.0,
-        "passed": 36,
-        "total": 90
-      },
       "SUM": {
-        "accuracy": 45.556,
-        "passed": 41,
+        "accuracy": 53.333,
+        "passed": 48,
         "total": 90
       },
       "WHERE": {
-        "accuracy": 24.167,
-        "passed": 29,
+        "accuracy": 22.5,
+        "passed": 27,
         "total": 120
       }
     },
     "accuracy_by_difficulty": {
       "easy": {
-        "accuracy": 35.556,
-        "passed": 224,
+        "accuracy": 36.825,
+        "passed": 232,
         "total": 630
       },
       "hard": {
-        "accuracy": 51.373,
-        "passed": 262,
+        "accuracy": 39.02,
+        "passed": 199,
         "total": 510
       },
       "medium": {
-        "accuracy": 58.485,
-        "passed": 386,
+        "accuracy": 57.879,
+        "passed": 382,
         "total": 660
       }
     },
-    "average_execution_time_ms": 193.647,
-    "average_similarity_score": 0.968,
-    "cache_hit_rate": 98.316,
-    "cache_miss_rate": 1.684,
+    "average_execution_time_ms": 123.893,
+    "average_similarity_score": 0.97,
+    "cache_hit_rate": 99.895,
+    "cache_miss_rate": 0.105,
     "dataset_analysis": {
       "functional": {
-        "accuracy": 51.0,
-        "passed": 153,
+        "accuracy": 51.667,
+        "passed": 155,
         "total": 300
       },
       "invalid": {
-        "accuracy": 30.0,
-        "passed": 30,
+        "accuracy": 45.0,
+        "passed": 45,
         "total": 100
       },
       "semantic": {
-        "accuracy": 47.933,
-        "passed": 719,
+        "accuracy": 43.867,
+        "passed": 658,
         "total": 1500
       }
     },
-    "failed_queries": 998,
-    "functional_accuracy": 51.0,
+    "failed_queries": 1042,
+    "functional_accuracy": 51.667,
     "generation_mode_distribution": {
-      "LLM": 1887,
+      "LLM": 1894,
       "Rule": 4,
-      "unknown": 9
+      "unknown": 2
     },
-    "invalid_detection_accuracy": 30.0,
-    "maximum_execution_time_ms": 1100.5,
-    "median_execution_time_ms": 178.4,
-    "minimum_execution_time_ms": 172.3,
-    "overall_accuracy": 47.474,
-    "p95_execution_time_ms": 216.5,
-    "result_equivalence_rate": 54.389,
-    "semantic_accuracy": 47.933,
-    "sql_equivalence_rate": 1.722,
-    "standard_deviation_execution_time_ms": 74.829,
-    "successful_queries": 902,
+    "invalid_detection_accuracy": 45.0,
+    "maximum_execution_time_ms": 624.152,
+    "median_execution_time_ms": 121.4,
+    "minimum_execution_time_ms": 109.2,
+    "overall_accuracy": 45.158,
+    "p95_execution_time_ms": 142.3,
+    "result_equivalence_rate": 53.222,
+    "semantic_accuracy": 43.867,
+    "sql_equivalence_rate": 2.111,
+    "standard_deviation_execution_time_ms": 22.166,
+    "successful_queries": 858,
     "total_queries": 1900,
-    "validation_failure_rate": 14.421
+    "validation_failure_rate": 18.947
   }
 }

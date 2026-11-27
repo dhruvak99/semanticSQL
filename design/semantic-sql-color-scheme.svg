@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#F6F8FB"/>
+  <rect x="0" y="0" width="350" height="900" fill="#102A43"/>
+  <text x="48" y="64" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700">SemanticSQL</text>
+  <text x="48" y="98" fill="#B7C7D9" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">Natural language RDBMS</text>
+  <rect x="24" y="148" width="302" height="54" rx="8" fill="#0F766E"/>
+  <text x="52" y="182" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">Query Analytics</text>
+  <text x="52" y="246" fill="#D5E0EC" font-family="DejaVu Sans, Arial, sans-serif" font-size="17">Dashboard</text>
+  <text x="52" y="294" fill="#D5E0EC" font-family="DejaVu Sans, Arial, sans-serif" font-size="17">Query Interface</text>
+  <text x="52" y="342" fill="#D5E0EC" font-family="DejaVu Sans, Arial, sans-serif" font-size="17">Semantic Cache</text>
+
+  <text x="398" y="78" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700">SemanticSQL Color Scheme</text>
+  <text x="398" y="112" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="17">Fresh, focused, and built for data-heavy workflows</text>
+
+  <rect x="398" y="160" width="992" height="210" rx="10" fill="#FFFFFF" stroke="#D9E1EA"/>
+  <text x="430" y="205" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Core UI</text>
+  <rect x="430" y="232" width="136" height="92" rx="6" fill="#F6F8FB"/><text x="430" y="350" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">App Background</text><text x="430" y="370" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">#F6F8FB</text>
+  <rect x="590" y="232" width="136" height="92" rx="6" fill="#FFFFFF" stroke="#D9E1EA"/><text x="590" y="350" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">Surface</text><text x="590" y="370" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">#FFFFFF</text>
+  <rect x="750" y="232" width="136" height="92" rx="6" fill="#102A43"/><text x="750" y="350" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">Sidebar</text><text x="750" y="370" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">#102A43</text>
+  <rect x="910" y="232" width="136" height="92" rx="6" fill="#172033"/><text x="910" y="350" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">Primary Text</text><text x="910" y="370" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">#172033</text>
+  <rect x="1070" y="232" width="136" height="92" rx="6" fill="#667085"/><text x="1070" y="350" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">Secondary Text</text><text x="1070" y="370" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">#667085</text>
+
+  <rect x="398" y="410" width="992" height="210" rx="10" fill="#FFFFFF" stroke="#D9E1EA"/>
+  <text x="430" y="455" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Accent Colors</text>
+  <rect x="430" y="482" width="200" height="84" rx="6" fill="#0F766E"/><text x="446" y="520" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Primary Teal</text><text x="446" y="545" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">#0F766E</text>
+  <rect x="650" y="482" width="200" height="84" rx="6" fill="#2563EB"/><text x="666" y="520" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Secondary Blue</text><text x="666" y="545" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">#2563EB</text>
+  <rect x="870" y="482" width="200" height="84" rx="6" fill="#D9E1EA"/><text x="886" y="520" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Border</text><text x="886" y="545" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">#D9E1EA</text>
+  <rect x="1090" y="482" width="200" height="84" rx="6" fill="#FFFFFF" stroke="#D9E1EA"/><text x="1106" y="520" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Card Surface</text><text x="1106" y="545" fill="#667085" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">#FFFFFF</text>
+
+  <rect x="398" y="660" width="992" height="170" rx="10" fill="#FFFFFF" stroke="#D9E1EA"/>
+  <text x="430" y="705" fill="#172033" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700">Status Colors</text>
+  <rect x="430" y="732" width="200" height="56" rx="6" fill="#16A34A"/><text x="500" y="767" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Success  #16A34A</text>
+  <rect x="650" y="732" width="200" height="56" rx="6" fill="#D97706"/><text x="720" y="767" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Warning  #D97706</text>
+  <rect x="870" y="732" width="200" height="56" rx="6" fill="#DC2626"/><text x="940" y="767" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Error  #DC2626</text>
+  <rect x="1090" y="732" width="200" height="56" rx="6" fill="#59A14F"/><text x="1140" y="767" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Positive Data</text>
+</svg>

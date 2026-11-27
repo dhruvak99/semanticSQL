@@ -85,8 +85,8 @@ export function ValidationCorrectionPage() {
           <Panel title="Validation Results Breakdown">
             {isLoading ? <CircularProgress size={22} /> : hasHistory ? (
               <DonutChart centerLabel={analytics.total_validated_queries.toString()} segments={[
-                { label: 'Valid', value: percent(analytics.valid_queries, analytics.total_validated_queries), color: '#16a34a' },
-                { label: 'Invalid', value: percent(analytics.invalid_queries, analytics.total_validated_queries), color: '#ef4444' }
+                { label: 'Valid', value: percent(analytics.valid_queries, analytics.total_validated_queries), color: '#FFB000' },
+                { label: 'Invalid', value: percent(analytics.invalid_queries, analytics.total_validated_queries), color: '#FF6B5E' }
               ]} />
             ) : <EmptyState />}
           </Panel>
@@ -96,8 +96,8 @@ export function ValidationCorrectionPage() {
           <Panel title="Schema Mismatch Analysis">
             {isLoading ? <CircularProgress size={22} /> : hasHistory ? (
               <DonutChart centerLabel={analytics.invalid_queries.toString()} segments={[
-                { label: 'Schema Mismatch', value: percent(analytics.schema_mismatch_count, Math.max(analytics.invalid_queries, 1)), color: '#ef4444' },
-                { label: 'Validation Failure', value: percent(otherValidationFailures, Math.max(analytics.invalid_queries, 1)), color: '#f59e0b' }
+                { label: 'Schema Mismatch', value: percent(analytics.schema_mismatch_count, Math.max(analytics.invalid_queries, 1)), color: '#FF6B5E' },
+                { label: 'Validation Failure', value: percent(otherValidationFailures, Math.max(analytics.invalid_queries, 1)), color: '#FFD166' }
               ]} />
             ) : <EmptyState />}
           </Panel>

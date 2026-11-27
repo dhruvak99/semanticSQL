@@ -1,58 +1,58 @@
 {
   "accuracy_by_category": {
     "AVG": {
-      "accuracy": 77.083,
-      "passed": 185,
+      "accuracy": 76.667,
+      "passed": 184,
       "total": 240
     },
     "COUNT": {
-      "accuracy": 69.667,
-      "passed": 209,
+      "accuracy": 68.667,
+      "passed": 206,
       "total": 300
     },
     "DISTINCT": {
-      "accuracy": 37.778,
-      "passed": 68,
+      "accuracy": 44.444,
+      "passed": 80,
       "total": 180
     },
     "EXISTS": {
-      "accuracy": 42.778,
-      "passed": 77,
+      "accuracy": 53.333,
+      "passed": 96,
       "total": 180
     },
     "GROUP_BY": {
-      "accuracy": 21.0,
-      "passed": 63,
+      "accuracy": 28.0,
+      "passed": 84,
       "total": 300
     },
     "HAVING": {
-      "accuracy": 62.917,
-      "passed": 151,
+      "accuracy": 49.167,
+      "passed": 118,
       "total": 240
     },
     "IN": {
-      "accuracy": 69.444,
-      "passed": 125,
+      "accuracy": 58.889,
+      "passed": 106,
       "total": 180
     },
     "JOIN": {
-      "accuracy": 52.5,
-      "passed": 189,
+      "accuracy": 30.0,
+      "passed": 108,
       "total": 360
     },
     "LIMIT": {
-      "accuracy": 4.444,
-      "passed": 8,
+      "accuracy": 12.222,
+      "passed": 22,
       "total": 180
     },
     "MAX": {
-      "accuracy": 55.556,
-      "passed": 100,
+      "accuracy": 48.889,
+      "passed": 88,
       "total": 180
     },
     "MIN": {
-      "accuracy": 67.222,
-      "passed": 121,
+      "accuracy": 63.333,
+      "passed": 114,
       "total": 180
     },
     "NESTED": {
@@ -61,82 +61,82 @@
       "total": 300
     },
     "ORDER_BY": {
-      "accuracy": 15.556,
-      "passed": 28,
+      "accuracy": 13.333,
+      "passed": 24,
       "total": 180
     },
     "SELECT": {
-      "accuracy": 41.667,
-      "passed": 75,
+      "accuracy": 43.333,
+      "passed": 78,
       "total": 180
     },
     "SUM": {
-      "accuracy": 43.889,
-      "passed": 79,
+      "accuracy": 53.333,
+      "passed": 96,
       "total": 180
     },
     "WHERE": {
-      "accuracy": 23.75,
-      "passed": 57,
+      "accuracy": 22.5,
+      "passed": 54,
       "total": 240
     }
   },
   "accuracy_by_difficulty": {
     "easy": {
-      "accuracy": 35.317,
-      "passed": 445,
+      "accuracy": 36.825,
+      "passed": 464,
       "total": 1260
     },
     "hard": {
-      "accuracy": 48.824,
-      "passed": 498,
+      "accuracy": 39.02,
+      "passed": 398,
       "total": 1020
     },
     "medium": {
-      "accuracy": 57.576,
-      "passed": 760,
+      "accuracy": 57.879,
+      "passed": 764,
       "total": 1320
     }
   },
-  "average_execution_time_ms": 295.744,
-  "average_similarity_score": 0.924,
-  "cache_hit_rate": 76.5,
-  "cache_miss_rate": 23.5,
+  "average_execution_time_ms": 124.16,
+  "average_similarity_score": 0.97,
+  "cache_hit_rate": 99.763,
+  "cache_miss_rate": 0.237,
   "dataset_analysis": {
     "functional": {
-      "accuracy": 48.167,
-      "passed": 289,
+      "accuracy": 51.667,
+      "passed": 310,
       "total": 600
     },
     "invalid": {
-      "accuracy": 31.5,
-      "passed": 63,
+      "accuracy": 45.0,
+      "passed": 90,
       "total": 200
     },
     "semantic": {
-      "accuracy": 47.133,
-      "passed": 1414,
+      "accuracy": 43.867,
+      "passed": 1316,
       "total": 3000
     }
   },
-  "failed_queries": 2034,
-  "functional_accuracy": 48.167,
+  "failed_queries": 2084,
+  "functional_accuracy": 51.667,
   "generation_mode_distribution": {
-    "LLM": 3740,
+    "LLM": 3788,
     "Rule": 8,
-    "unknown": 52
+    "unknown": 4
   },
-  "invalid_detection_accuracy": 31.5,
-  "maximum_execution_time_ms": 4304.5,
-  "median_execution_time_ms": 179.7,
-  "minimum_execution_time_ms": 18.5,
-  "overall_accuracy": 46.474,
-  "p95_execution_time_ms": 818.3,
-  "result_equivalence_rate": 54.056,
-  "semantic_accuracy": 47.133,
-  "sql_equivalence_rate": 1.722,
-  "standard_deviation_execution_time_ms": 262.967,
-  "successful_queries": 1766,
+  "invalid_detection_accuracy": 45.0,
+  "maximum_execution_time_ms": 4460.7,
+  "median_execution_time_ms": 121.0,
+  "minimum_execution_time_ms": 103.0,
+  "overall_accuracy": 45.158,
+  "p95_execution_time_ms": 140.4,
+  "result_equivalence_rate": 53.222,
+  "semantic_accuracy": 43.867,
+  "sql_equivalence_rate": 2.111,
+  "standard_deviation_execution_time_ms": 75.06,
+  "successful_queries": 1716,
   "total_queries": 3800,
-  "validation_failure_rate": 15.605
+  "validation_failure_rate": 18.947
 }

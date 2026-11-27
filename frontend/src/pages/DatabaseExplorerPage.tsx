@@ -157,7 +157,7 @@ export function DatabaseExplorerPage() {
             minHeight: 640
           }}
         >
-          <Box sx={{ borderRight: { md: '1px solid' }, borderBottom: { xs: '1px solid', md: 0 }, borderColor: 'divider', bgcolor: '#fbfcfe' }}>
+          <Box sx={{ borderRight: { md: '1px solid' }, borderBottom: { xs: '1px solid', md: 0 }, borderColor: 'divider', bgcolor: '#22282D' }}>
             <Stack direction="row" spacing={1} sx={{ alignItems: 'center', px: 2, py: 1.75 }}>
               <TableChartIcon color="primary" fontSize="small" />
               <Typography fontWeight={800} variant="subtitle2">Tables</Typography>
@@ -197,7 +197,7 @@ export function DatabaseExplorerPage() {
                       mb: 0.5,
                       py: 0.75,
                       '&.Mui-selected': {
-                        bgcolor: '#eaf1ff',
+                        bgcolor: '#4A2D1D',
                         borderLeft: '3px solid',
                         borderColor: 'primary.main'
                       }

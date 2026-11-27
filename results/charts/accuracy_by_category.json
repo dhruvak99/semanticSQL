@@ -1,57 +1,57 @@
 {
   "AVG": {
-    "accuracy": 77.083,
-    "passed": 185,
+    "accuracy": 76.667,
+    "passed": 184,
     "total": 240
   },
   "COUNT": {
-    "accuracy": 69.667,
-    "passed": 209,
+    "accuracy": 68.667,
+    "passed": 206,
     "total": 300
   },
   "DISTINCT": {
-    "accuracy": 37.778,
-    "passed": 68,
+    "accuracy": 44.444,
+    "passed": 80,
     "total": 180
   },
   "EXISTS": {
-    "accuracy": 42.778,
-    "passed": 77,
+    "accuracy": 53.333,
+    "passed": 96,
     "total": 180
   },
   "GROUP_BY": {
-    "accuracy": 21.0,
-    "passed": 63,
+    "accuracy": 28.0,
+    "passed": 84,
     "total": 300
   },
   "HAVING": {
-    "accuracy": 62.917,
-    "passed": 151,
+    "accuracy": 49.167,
+    "passed": 118,
     "total": 240
   },
   "IN": {
-    "accuracy": 69.444,
-    "passed": 125,
+    "accuracy": 58.889,
+    "passed": 106,
     "total": 180
   },
   "JOIN": {
-    "accuracy": 52.5,
-    "passed": 189,
+    "accuracy": 30.0,
+    "passed": 108,
     "total": 360
   },
   "LIMIT": {
-    "accuracy": 4.444,
-    "passed": 8,
+    "accuracy": 12.222,
+    "passed": 22,
     "total": 180
   },
   "MAX": {
-    "accuracy": 55.556,
-    "passed": 100,
+    "accuracy": 48.889,
+    "passed": 88,
     "total": 180
   },
   "MIN": {
-    "accuracy": 67.222,
-    "passed": 121,
+    "accuracy": 63.333,
+    "passed": 114,
     "total": 180
   },
   "NESTED": {
@@ -60,23 +60,23 @@
     "total": 300
   },
   "ORDER_BY": {
-    "accuracy": 15.556,
-    "passed": 28,
+    "accuracy": 13.333,
+    "passed": 24,
     "total": 180
   },
   "SELECT": {
-    "accuracy": 41.667,
-    "passed": 75,
+    "accuracy": 43.333,
+    "passed": 78,
     "total": 180
   },
   "SUM": {
-    "accuracy": 43.889,
-    "passed": 79,
+    "accuracy": 53.333,
+    "passed": 96,
     "total": 180
   },
   "WHERE": {
-    "accuracy": 23.75,
-    "passed": 57,
+    "accuracy": 22.5,
+    "passed": 54,
     "total": 240
   }
 }

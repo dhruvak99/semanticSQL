@@ -1,17 +1,17 @@
 {
   "easy": {
-    "accuracy": 35.317,
-    "passed": 445,
+    "accuracy": 36.825,
+    "passed": 464,
     "total": 1260
   },
   "hard": {
-    "accuracy": 48.824,
-    "passed": 498,
+    "accuracy": 39.02,
+    "passed": 398,
     "total": 1020
   },
   "medium": {
-    "accuracy": 57.576,
-    "passed": 760,
+    "accuracy": 57.879,
+    "passed": 764,
     "total": 1320
   }
 }

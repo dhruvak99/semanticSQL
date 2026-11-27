@@ -18,15 +18,15 @@ export function Sidebar({ drawerWidth }: SidebarProps) {
           width: drawerWidth,
           boxSizing: 'border-box',
           borderRight: 0,
-          color: '#dbeafe',
-          background: 'linear-gradient(180deg, #061427 0%, #071c34 54%, #03111f 100%)'
+          color: '#F7F3EE',
+          background: '#1A1F23'
         }
       }}
     >
       <Toolbar>
         <Box>
           <Typography variant="h6">SemanticSQL</Typography>
-          <Typography sx={{ color: '#9fb2cc' }} variant="body2">
+          <Typography sx={{ color: '#B8BDC2' }} variant="body2">
             Natural language RDBMS
           </Typography>
         </Box>
@@ -45,17 +45,17 @@ export function Sidebar({ drawerWidth }: SidebarProps) {
                 borderRadius: 1,
                 mb: 0.5,
                 '&.active': {
-                  bgcolor: '#3b4df5',
+                  bgcolor: '#F58220',
                   color: '#ffffff',
                   '& .MuiListItemIcon-root': {
                     color: '#ffffff'
                   }
                 },
                 '& .MuiListItemIcon-root': {
-                  color: '#dbeafe'
+                  color: '#B8BDC2'
                 },
                 '&:hover': {
-                  bgcolor: 'rgba(255, 255, 255, 0.09)'
+                  bgcolor: '#282E33'
                 }
               }}
             >

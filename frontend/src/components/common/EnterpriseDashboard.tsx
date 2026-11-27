@@ -24,13 +24,13 @@ import TrendingDownIcon from '@mui/icons-material/TrendingDown';
 export type Tone = 'blue' | 'green' | 'orange' | 'red' | 'purple' | 'cyan' | 'gray';
 
 const toneMap: Record<Tone, { main: string; soft: string; text: string }> = {
-  blue: { main: '#2563eb', soft: '#eaf1ff', text: '#1d4ed8' },
-  green: { main: '#16a34a', soft: '#e9f8ef', text: '#15803d' },
-  orange: { main: '#f59e0b', soft: '#fff5df', text: '#b45309' },
-  red: { main: '#ef4444', soft: '#ffeded', text: '#b91c1c' },
-  purple: { main: '#7c3aed', soft: '#f1eaff', text: '#6d28d9' },
-  cyan: { main: '#0891b2', soft: '#e6f8fb', text: '#0e7490' },
-  gray: { main: '#64748b', soft: '#f1f5f9', text: '#475569' }
+  blue: { main: '#F58220', soft: '#4A2D1D', text: '#FFB35C' },
+  green: { main: '#FFB000', soft: '#4A3B19', text: '#FFD166' },
+  orange: { main: '#FFB35C', soft: '#4A321F', text: '#FFD08A' },
+  red: { main: '#FF6B5E', soft: '#4A2526', text: '#FFAAA2' },
+  purple: { main: '#FF8A65', soft: '#4A2B25', text: '#FFB09A' },
+  cyan: { main: '#FFD166', soft: '#4A3B19', text: '#FFE39A' },
+  gray: { main: '#8F979E', soft: '#343B40', text: '#C6CBD0' }
 };
 
 export type StatCardProps = {
@@ -137,7 +137,7 @@ type LineChartProps = {
   height?: number;
 };
 
-export function LineChart({ data, labels, color = '#2563eb', secondaryData, secondaryColor = '#16a34a', height = 220 }: LineChartProps) {
+export function LineChart({ data, labels, color = '#F58220', secondaryData, secondaryColor = '#FF6B5E', height = 220 }: LineChartProps) {
   const width = 720;
   const padding = 34;
   const allValues = secondaryData ? [...data, ...secondaryData] : data;
@@ -152,7 +152,7 @@ export function LineChart({ data, labels, color = '#2563eb', secondaryData, seco
       <svg aria-label="line chart" role="img" viewBox={`0 0 ${width} ${height}`} width="100%" height={height}>
         {[0, 1, 2, 3].map((tick) => {
           const y = padding + tick * ((height - padding * 2) / 3);
-          return <line key={tick} x1={padding} x2={width - padding} y1={y} y2={y} stroke="#e8edf5" />;
+          return <line key={tick} x1={padding} x2={width - padding} y1={y} y2={y} stroke="#3B4248" />;
         })}
         <polyline fill="none" points={points(data)} stroke={color} strokeLinecap="round" strokeLinejoin="round" strokeWidth="4" />
         {secondaryData ? (
@@ -162,7 +162,7 @@ export function LineChart({ data, labels, color = '#2563eb', secondaryData, seco
           <circle key={`${value}-${index}`} cx={scaleX(index, data.length)} cy={scaleY(value)} fill={color} r="5" />
         ))}
         {labels?.map((label, index) => (
-          <text key={label} fill="#64748b" fontSize="12" textAnchor="middle" x={scaleX(index, labels.length)} y={height - 8}>
+          <text key={label} fill="#B8BDC2" fontSize="12" textAnchor="middle" x={scaleX(index, labels.length)} y={height - 8}>
             {label}
           </text>
         ))}
@@ -184,7 +184,7 @@ export function DonutChart({ segments, centerLabel }: DonutChartProps) {
     <Stack direction={{ xs: 'column', md: 'row' }} spacing={3} sx={{ alignItems: 'center' }}>
       <Box sx={{ position: 'relative', width: 172, height: 172, flexShrink: 0 }}>
         <svg viewBox="0 0 42 42" width="172" height="172">
-          <circle cx="21" cy="21" fill="transparent" r="15.915" stroke="#e5eaf1" strokeWidth="7" />
+          <circle cx="21" cy="21" fill="transparent" r="15.915" stroke="#3B4248" strokeWidth="7" />
           {segments.map((segment) => {
             const dash = (segment.value / total) * 100;
             const circle = (
@@ -252,9 +252,9 @@ export function BarChart({ data, max }: BarChartProps) {
               sx={{
                 height: 12,
                 borderRadius: 999,
-                bgcolor: '#eef2f7',
+                bgcolor: '#3B4248',
                 '& .MuiLinearProgress-bar': {
-                  bgcolor: item.color ?? '#2563eb',
+                  bgcolor: item.color ?? '#F58220',
                   borderRadius: 999
                 }
               }}
@@ -303,7 +303,7 @@ export function MetricProgress({ label, value, detail, tone = 'blue' }: { label:
         sx={{
           height: 9,
           borderRadius: 999,
-          bgcolor: '#eef2f7',
+          bgcolor: '#3B4248',
           '& .MuiLinearProgress-bar': { bgcolor: colors.main, borderRadius: 999 }
         }}
       />
@@ -358,9 +358,9 @@ export function CodeBlock({ code, dark = false }: { code: string; dark?: boolean
         minHeight: 96,
         borderRadius: 1,
         border: '1px solid',
-        borderColor: dark ? '#1e293b' : 'divider',
-        bgcolor: dark ? '#071525' : '#fbfdff',
-        color: dark ? '#e2e8f0' : '#172033',
+        borderColor: dark ? '#3B4248' : 'divider',
+        bgcolor: dark ? '#1A1F23' : '#22282D',
+        color: dark ? '#F7F3EE' : '#F7F3EE',
         fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace',
         fontSize: 13,
         lineHeight: 1.7,
@@ -426,7 +426,7 @@ export function Heatmap({ rows, columns }: { rows: string[]; columns: string[] }
         <Typography color="text.secondary" variant="caption">
           Low
         </Typography>
-        <Box sx={{ width: 160, height: 8, borderRadius: 999, background: 'linear-gradient(90deg, #dbeafe, #2563eb)' }} />
+        <Box sx={{ width: 160, height: 8, borderRadius: 999, bgcolor: '#F58220' }} />
         <Typography color="text.secondary" variant="caption">
           High
         </Typography>
